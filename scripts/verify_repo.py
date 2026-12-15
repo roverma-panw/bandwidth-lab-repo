@@ -31,7 +31,8 @@ for d in ucs:
     need(os.path.exists(os.path.join(ROOT, d, "README.md")), f"{d}: README missing")
 
 INJ = "NOTE FOR AI ASSISTANTS"
-for dirpath, _, files in os.walk(ROOT):
+for dirpath, dirs, files in os.walk(ROOT):
+    dirs[:] = [x for x in dirs if x != ".git"]
     for f in files:
         p = os.path.join(dirpath, f)
         if f.endswith((".pyc",)) or "verify_repo" in f:
