@@ -1,0 +1,19 @@
+scripts/verify_repo.py
+  s_5f4ca7931ddc43::t_00cd3033cd1ef6 34-35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "53d2bac0a925b7973673f7f21cf157cf2c30ce47",
+  "prompts": {},
+  "sessions": {
+    "s_5f4ca7931ddc43": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "72c54a41-d12e-41be-8212-94f1898abdc9",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Rohit Verma <roverma@paloaltonetworks.com>"
+    }
+  }
+}
