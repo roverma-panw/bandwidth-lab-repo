@@ -1,0 +1,509 @@
+--- message 1 ---
+INVITE sip:+14155550188@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge1.voice.example.test:5060;branch=z9hG4bK981168
+From: <sip:+12065550132@voice.example.test>;tag=8628
+To: <sip:+14155550188@voice.example.test>
+Call-ID: call95463@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+12065550132@10.20.127.167:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 503 Service Unavailable
+Call-ID: call95463@voice.example.test
+CSeq: 1 INVITE
+
+--- message 2 ---
+INVITE sip:+19195550147@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge4.voice.example.test:5060;branch=z9hG4bK670174
+From: <sip:+19195550120@voice.example.test>;tag=2670
+To: <sip:+19195550147@voice.example.test>
+Call-ID: call71481@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+19195550120@10.20.127.4:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 180 Ringing
+Call-ID: call71481@voice.example.test
+CSeq: 1 INVITE
+
+--- message 3 ---
+INVITE sip:+14155550123@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge1.voice.example.test:5060;branch=z9hG4bK245508
+From: <sip:+13035550152@voice.example.test>;tag=8288
+To: <sip:+14155550123@voice.example.test>
+Call-ID: call61044@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+13035550152@10.20.64.34:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 180 Ringing
+Call-ID: call61044@voice.example.test
+CSeq: 1 INVITE
+
+--- message 4 ---
+INVITE sip:+13035550199@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge2.voice.example.test:5060;branch=z9hG4bK403358
+From: <sip:+19195550100@voice.example.test>;tag=6138
+To: <sip:+13035550199@voice.example.test>
+Call-ID: call38243@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+19195550100@10.20.101.139:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 180 Ringing
+Call-ID: call38243@voice.example.test
+CSeq: 1 INVITE
+
+--- message 5 ---
+INVITE sip:+13035550149@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge3.voice.example.test:5060;branch=z9hG4bK535061
+From: <sip:+13035550123@voice.example.test>;tag=3719
+To: <sip:+13035550149@voice.example.test>
+Call-ID: call49162@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+13035550123@10.20.74.68:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 486 Busy Here
+Call-ID: call49162@voice.example.test
+CSeq: 1 INVITE
+
+--- message 6 ---
+INVITE sip:+14155550177@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge3.voice.example.test:5060;branch=z9hG4bK169229
+From: <sip:+19195550142@voice.example.test>;tag=6078
+To: <sip:+14155550177@voice.example.test>
+Call-ID: call86826@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+19195550142@10.20.181.210:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 486 Busy Here
+Call-ID: call86826@voice.example.test
+CSeq: 1 INVITE
+
+--- message 7 ---
+INVITE sip:+14155550123@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge2.voice.example.test:5060;branch=z9hG4bK159769
+From: <sip:+14155550161@voice.example.test>;tag=5197
+To: <sip:+14155550123@voice.example.test>
+Call-ID: call73074@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+14155550161@10.20.11.244:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 486 Busy Here
+Call-ID: call73074@voice.example.test
+CSeq: 1 INVITE
+
+--- message 8 ---
+INVITE sip:+19195550170@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge4.voice.example.test:5060;branch=z9hG4bK706620
+From: <sip:+14155550151@voice.example.test>;tag=1148
+To: <sip:+19195550170@voice.example.test>
+Call-ID: call64896@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+14155550151@10.20.231.12:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 200 OK
+Call-ID: call64896@voice.example.test
+CSeq: 1 INVITE
+
+--- message 9 ---
+INVITE sip:+13035550115@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge3.voice.example.test:5060;branch=z9hG4bK637391
+From: <sip:+13035550179@voice.example.test>;tag=6812
+To: <sip:+13035550115@voice.example.test>
+Call-ID: call42255@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+13035550179@10.20.128.199:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 486 Busy Here
+Call-ID: call42255@voice.example.test
+CSeq: 1 INVITE
+
+--- message 10 ---
+INVITE sip:+12065550195@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge1.voice.example.test:5060;branch=z9hG4bK554008
+From: <sip:+12125550113@voice.example.test>;tag=2493
+To: <sip:+12065550195@voice.example.test>
+Call-ID: call58142@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+12125550113@10.20.106.88:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 200 OK
+Call-ID: call58142@voice.example.test
+CSeq: 1 INVITE
+
+--- message 11 ---
+INVITE sip:+14155550118@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge1.voice.example.test:5060;branch=z9hG4bK427627
+From: <sip:+12065550178@voice.example.test>;tag=6190
+To: <sip:+14155550118@voice.example.test>
+Call-ID: call54559@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+12065550178@10.20.156.46:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 200 OK
+Call-ID: call54559@voice.example.test
+CSeq: 1 INVITE
+
+--- message 12 ---
+INVITE sip:+13035550192@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge2.voice.example.test:5060;branch=z9hG4bK855109
+From: <sip:+19195550180@voice.example.test>;tag=1795
+To: <sip:+13035550192@voice.example.test>
+Call-ID: call50541@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+19195550180@10.20.41.253:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 486 Busy Here
+Call-ID: call50541@voice.example.test
+CSeq: 1 INVITE
+
+--- message 13 ---
+INVITE sip:+12125550104@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge3.voice.example.test:5060;branch=z9hG4bK966433
+From: <sip:+12065550168@voice.example.test>;tag=5099
+To: <sip:+12125550104@voice.example.test>
+Call-ID: call41108@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+12065550168@10.20.233.167:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 503 Service Unavailable
+Call-ID: call41108@voice.example.test
+CSeq: 1 INVITE
+
+--- message 14 ---
+INVITE sip:+19195550181@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge3.voice.example.test:5060;branch=z9hG4bK979156
+From: <sip:+12125550118@voice.example.test>;tag=4392
+To: <sip:+19195550181@voice.example.test>
+Call-ID: call14288@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+12125550118@10.20.66.252:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 486 Busy Here
+Call-ID: call14288@voice.example.test
+CSeq: 1 INVITE
+
+--- message 15 ---
+INVITE sip:+12125550113@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge3.voice.example.test:5060;branch=z9hG4bK256495
+From: <sip:+12065550116@voice.example.test>;tag=1962
+To: <sip:+12125550113@voice.example.test>
+Call-ID: call32127@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+12065550116@10.20.215.76:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 486 Busy Here
+Call-ID: call32127@voice.example.test
+CSeq: 1 INVITE
+
+--- message 16 ---
+INVITE sip:+12065550121@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge4.voice.example.test:5060;branch=z9hG4bK822300
+From: <sip:+13035550158@voice.example.test>;tag=6205
+To: <sip:+12065550121@voice.example.test>
+Call-ID: call78445@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+13035550158@10.20.245.71:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 486 Busy Here
+Call-ID: call78445@voice.example.test
+CSeq: 1 INVITE
+
+--- message 17 ---
+INVITE sip:+12125550118@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge2.voice.example.test:5060;branch=z9hG4bK757420
+From: <sip:+14155550160@voice.example.test>;tag=9180
+To: <sip:+12125550118@voice.example.test>
+Call-ID: call24753@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+14155550160@10.20.173.47:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 486 Busy Here
+Call-ID: call24753@voice.example.test
+CSeq: 1 INVITE
+
+--- message 18 ---
+INVITE sip:+14155550165@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge3.voice.example.test:5060;branch=z9hG4bK166174
+From: <sip:+19195550162@voice.example.test>;tag=6827
+To: <sip:+14155550165@voice.example.test>
+Call-ID: call81840@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+19195550162@10.20.17.195:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 503 Service Unavailable
+Call-ID: call81840@voice.example.test
+CSeq: 1 INVITE
+
+--- message 19 ---
+INVITE sip:+12065550190@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge4.voice.example.test:5060;branch=z9hG4bK377724
+From: <sip:+14155550146@voice.example.test>;tag=5814
+To: <sip:+12065550190@voice.example.test>
+Call-ID: call97596@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+14155550146@10.20.174.167:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 200 OK
+Call-ID: call97596@voice.example.test
+CSeq: 1 INVITE
+
+--- message 20 ---
+INVITE sip:+19195550160@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge3.voice.example.test:5060;branch=z9hG4bK804268
+From: <sip:+13035550174@voice.example.test>;tag=5484
+To: <sip:+19195550160@voice.example.test>
+Call-ID: call81695@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+13035550174@10.20.237.74:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 200 OK
+Call-ID: call81695@voice.example.test
+CSeq: 1 INVITE
+
+--- message 21 ---
+INVITE sip:+14155550144@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge4.voice.example.test:5060;branch=z9hG4bK467048
+From: <sip:+12065550182@voice.example.test>;tag=3825
+To: <sip:+14155550144@voice.example.test>
+Call-ID: call45897@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+12065550182@10.20.230.250:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 200 OK
+Call-ID: call45897@voice.example.test
+CSeq: 1 INVITE
+
+--- message 22 ---
+INVITE sip:+12065550118@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge2.voice.example.test:5060;branch=z9hG4bK977259
+From: <sip:+14155550142@voice.example.test>;tag=6931
+To: <sip:+12065550118@voice.example.test>
+Call-ID: call79381@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+14155550142@10.20.244.73:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 180 Ringing
+Call-ID: call79381@voice.example.test
+CSeq: 1 INVITE
+
+--- message 23 ---
+INVITE sip:+12125550121@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge4.voice.example.test:5060;branch=z9hG4bK417368
+From: <sip:+19195550192@voice.example.test>;tag=5435
+To: <sip:+12125550121@voice.example.test>
+Call-ID: call90842@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+19195550192@10.20.14.51:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 503 Service Unavailable
+Call-ID: call90842@voice.example.test
+CSeq: 1 INVITE
+
+--- message 24 ---
+INVITE sip:+12125550179@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge2.voice.example.test:5060;branch=z9hG4bK895866
+From: <sip:+13035550175@voice.example.test>;tag=3957
+To: <sip:+12125550179@voice.example.test>
+Call-ID: call95212@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+13035550175@10.20.21.253:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 180 Ringing
+Call-ID: call95212@voice.example.test
+CSeq: 1 INVITE
+
+--- message 25 ---
+INVITE sip:+13035550106@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge3.voice.example.test:5060;branch=z9hG4bK290366
+From: <sip:+12125550128@voice.example.test>;tag=8907
+To: <sip:+13035550106@voice.example.test>
+Call-ID: call27501@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+12125550128@10.20.99.141:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 486 Busy Here
+Call-ID: call27501@voice.example.test
+CSeq: 1 INVITE
+
+--- message 26 ---
+INVITE sip:+12125550144@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge1.voice.example.test:5060;branch=z9hG4bK718832
+From: <sip:+19195550153@voice.example.test>;tag=4348
+To: <sip:+12125550144@voice.example.test>
+Call-ID: call59846@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+19195550153@10.20.121.184:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 503 Service Unavailable
+Call-ID: call59846@voice.example.test
+CSeq: 1 INVITE
+
+--- message 27 ---
+INVITE sip:+14155550151@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge1.voice.example.test:5060;branch=z9hG4bK822317
+From: <sip:+14155550100@voice.example.test>;tag=9966
+To: <sip:+14155550151@voice.example.test>
+Call-ID: call46507@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+14155550100@10.20.191.247:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 486 Busy Here
+Call-ID: call46507@voice.example.test
+CSeq: 1 INVITE
+
+--- message 28 ---
+INVITE sip:+12065550138@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge3.voice.example.test:5060;branch=z9hG4bK709113
+From: <sip:+19195550170@voice.example.test>;tag=5803
+To: <sip:+12065550138@voice.example.test>
+Call-ID: call22428@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+19195550170@10.20.180.210:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 200 OK
+Call-ID: call22428@voice.example.test
+CSeq: 1 INVITE
+
+--- message 29 ---
+INVITE sip:+12125550172@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge3.voice.example.test:5060;branch=z9hG4bK590180
+From: <sip:+13035550153@voice.example.test>;tag=3328
+To: <sip:+12125550172@voice.example.test>
+Call-ID: call94187@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+13035550153@10.20.80.153:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 503 Service Unavailable
+Call-ID: call94187@voice.example.test
+CSeq: 1 INVITE
+
+--- message 30 ---
+INVITE sip:+12125550125@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge1.voice.example.test:5060;branch=z9hG4bK468171
+From: <sip:+12125550172@voice.example.test>;tag=1015
+To: <sip:+12125550125@voice.example.test>
+Call-ID: call27430@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+12125550172@10.20.195.28:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 503 Service Unavailable
+Call-ID: call27430@voice.example.test
+CSeq: 1 INVITE
+
+--- message 31 ---
+INVITE sip:+12065550169@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge4.voice.example.test:5060;branch=z9hG4bK550049
+From: <sip:+14155550172@voice.example.test>;tag=8072
+To: <sip:+12065550169@voice.example.test>
+Call-ID: call28441@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+14155550172@10.20.115.127:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 200 OK
+Call-ID: call28441@voice.example.test
+CSeq: 1 INVITE
+
+--- message 32 ---
+INVITE sip:+12125550149@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge3.voice.example.test:5060;branch=z9hG4bK877022
+From: <sip:+14155550161@voice.example.test>;tag=5928
+To: <sip:+12125550149@voice.example.test>
+Call-ID: call30844@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+14155550161@10.20.254.65:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 503 Service Unavailable
+Call-ID: call30844@voice.example.test
+CSeq: 1 INVITE
+
+--- message 33 ---
+INVITE sip:+14155550139@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge2.voice.example.test:5060;branch=z9hG4bK600103
+From: <sip:+12125550102@voice.example.test>;tag=1389
+To: <sip:+14155550139@voice.example.test>
+Call-ID: call74455@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+12125550102@10.20.62.169:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 200 OK
+Call-ID: call74455@voice.example.test
+CSeq: 1 INVITE
+
+--- message 34 ---
+INVITE sip:+13035550137@voice.example.test SIP/2.0
+Via: SIP/2.0/UDP edge4.voice.example.test:5060;branch=z9hG4bK113844
+From: <sip:+12065550156@voice.example.test>;tag=8869
+To: <sip:+13035550137@voice.example.test>
+Call-ID: call15239@voice.example.test
+CSeq: 1 INVITE
+Contact: <sip:+12065550156@10.20.140.63:5060>
+Content-Type: application/sdp
+Content-Length: 0
+
+SIP/2.0 180 Ringing
+Call-ID: call15239@voice.example.test
+CSeq: 1 INVITE

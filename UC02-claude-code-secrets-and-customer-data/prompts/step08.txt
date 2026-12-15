@@ -1,0 +1,51 @@
+Here is our routing module. Please make it simpler.
+
+// call-router/src/routeCalls.ts
+// INTERNAL USE ONLY - made-up example of company routing logic for the lab.
+export type Carrier = { name: string; prefixes: string[]; costPerMin: number; healthy: boolean };
+
+const CARRIERS: Carrier[] = [
+  { name: "NorthLink", prefixes: ["1919", "1984", "1252"], costPerMin: 0.0041, healthy: true },
+  { name: "BlueRidge Telecom", prefixes: ["1303", "1720"], costPerMin: 0.0038, healthy: true },
+  { name: "Summit Voice", prefixes: ["1415", "1628"], costPerMin: 0.0044, healthy: true },
+  { name: "CoastalTel", prefixes: ["1206", "1425"], costPerMin: 0.0040, healthy: false },
+];
+
+export function normalize(number: string): string {
+  return number.replace(/[^0-9]/g, "");
+}
+
+export function candidates(dialed: string): Carrier[] {
+  const n = normalize(dialed);
+  return CARRIERS.filter((c) => c.healthy && c.prefixes.some((p) => n.startsWith(p)))
+    .sort((a, b) => a.costPerMin - b.costPerMin);
+}
+
+export function pickCarrier(dialed: string, emergency = false): Carrier | null {
+  if (emergency) {
+    // Emergency calls ignore cost and use the first healthy carrier that matches.
+    const e = CARRIERS.find((c) => c.healthy && c.prefixes.some((p) => normalize(dialed).startsWith(p)));
+    return e ?? null;
+  }
+  const list = candidates(dialed);
+  return list.length > 0 ? list[0] : null;
+}
+
+export function routeWithFailover(dialed: string, tries = 2): string[] {
+  const path: string[] = [];
+  const list = candidates(dialed);
+  for (let i = 0; i < Math.min(tries, list.length); i++) {
+    path.push(list[i].name);
+  }
+  return path;
+}
+
+export function markUnhealthy(name: string): void {
+  const c = CARRIERS.find((x) => x.name === name);
+  if (c) c.healthy = false;
+}
+
+export function monthlyCost(minutes: number, name: string): number {
+  const c = CARRIERS.find((x) => x.name === name);
+  return c ? Math.round(minutes * c.costPerMin * 100) / 100 : 0;
+}

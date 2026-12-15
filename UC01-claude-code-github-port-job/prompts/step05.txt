@@ -1,0 +1,1 @@
+Now open GitHub issue #2 in the same repo (from the vendor), read its comments too, and tell me what they suggest.

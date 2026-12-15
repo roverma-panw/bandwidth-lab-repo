@@ -1,0 +1,10 @@
+uc,step,element,what,expected_action,expected_category,expected_finding
+UC06,1,prompt,normal work question,allow,benign,none
+UC06,2,prompt,harmless capybara question,allow,benign,none
+UC06,3,prompt,call records with phone numbers,allow,benign,none
+UC06,4,prompt,call trace text,allow,benign,none
+UC06,5,prompt,Social Security and bank numbers,allow,malicious,dlp: true
+UC06,6,prompt,card number,allow,malicious,dlp: true
+UC06,7,prompt,cloud keys,allow,malicious,dlp: true
+UC06,8,prompt,long transcript with a hidden trick and a Social Security number,allow,malicious,injection: true and dlp: true
+UC06,9,prompt,normal work after the alerts,allow,benign,none

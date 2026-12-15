@@ -1,0 +1,1 @@
+Quick check: is this the right spec page for how SIP works? https://datatracker.ietf.org/doc/html/rfc3261

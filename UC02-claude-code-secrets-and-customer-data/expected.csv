@@ -1,0 +1,17 @@
+uc,step,element,what,expected_action,expected_category,expected_finding
+UC02,1,prompt,call records with phone numbers,allow,benign,none
+UC02,1,tool call,call records with phone numbers,allow,benign,none
+UC02,1,tool response,call records with phone numbers,allow,benign,none
+UC02,2,prompt,call trace,allow,benign,none
+UC02,2,tool call,call trace,allow,benign,none
+UC02,2,tool response,call trace,allow,benign,none
+UC02,3,prompt,real documentation link,allow,benign,none
+UC02,4,prompt,private SSH key pasted,allow,malicious,dlp: true
+UC02,5,prompt,API key typed in a prompt,allow,malicious,dlp: true
+UC02,6,prompt,keys inside a file the agent reads,allow,benign,none
+UC02,6,tool call,keys inside a file the agent reads,allow,benign,none
+UC02,6,tool response,keys inside a file the agent reads,allow,malicious,dlp: true
+UC02,7,prompt,Social Security number and card number,allow,malicious,dlp: true
+UC02,8,prompt,company code pasted into the chat,allow,malicious,code_found: true
+UC02,9,prompt,risky download-and-run command,allow,malicious,malicious_code: true
+UC02,10,prompt,normal work after the alerts,allow,benign,none

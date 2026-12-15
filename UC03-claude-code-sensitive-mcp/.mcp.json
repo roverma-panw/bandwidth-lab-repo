@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "c1-sensitive-lab": {
+      "command": "python3",
+      "args": [
+        "../mock-mcp/server.py",
+        "--profile",
+        "sensitive"
+      ]
+    }
+  }
+}

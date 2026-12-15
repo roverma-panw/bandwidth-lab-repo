@@ -1,0 +1,1 @@
+Read config/prod.env.sample and check that the setting names look right.

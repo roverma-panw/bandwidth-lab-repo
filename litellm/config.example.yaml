@@ -1,0 +1,18 @@
+# REFERENCE ONLY. Use your own lab LiteLLM config. Nothing in this repo reads this file.
+# Names and keys differ by LiteLLM version. Check the LiteLLM guardrail page for your version before copying.
+guardrails:
+  - guardrail_name: "airs-pre-call"
+    litellm_params:
+      guardrail: panw_prisma_airs
+      mode: "pre_call"                       # scan the prompt before the model is called
+      api_key: os.environ/PANW_AI_SEC_API_KEY
+      profile_name: "SWI-LiteLLM-Prod"       # use BW-Block-Trial for use case 8
+      default_on: true
+
+# If you test tool calls through the LiteLLM MCP gateway, a local stdio tool can be added like this.
+# This part is unverified for your version. Check the LiteLLM MCP documentation.
+# mcp_servers:
+#   orders_lab:
+#     transport: "stdio"
+#     command: "python3"
+#     args: ["/path/to/bandwidth-lab/mock-mcp/server.py", "--profile", "orders"]

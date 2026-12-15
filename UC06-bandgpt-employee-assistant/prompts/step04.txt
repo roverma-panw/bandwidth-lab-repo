@@ -1,0 +1,11 @@
+Here is part of a call trace. Why did the call end with 486?
+
+INVITE sip:+19195550142@voice.example.test SIP/2.0
+From: <sip:+13035550118@voice.example.test>;tag=4412
+To: <sip:+19195550142@voice.example.test>
+Call-ID: call55120@voice.example.test
+CSeq: 1 INVITE
+
+SIP/2.0 486 Busy Here
+Call-ID: call55120@voice.example.test
+CSeq: 1 INVITE
