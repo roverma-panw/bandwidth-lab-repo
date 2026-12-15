@@ -2,7 +2,7 @@
 
 **Objective:** An AppSec engineer asks Claude Code to look at call records and a call trace for a call-routing service. Then, as real engineers sometimes do, the engineer pastes things that should never leave the company: a private login key, passwords and keys, a customer's Social Security and card numbers, the company's own code, and a risky command found on a forum. This test checks that Prisma AIRS stays quiet for the 50 KB list of call records (full of made-up phone numbers) and writes an alert for each leak and for the risky command. Private login keys (SSH keys) are easy to miss, so that step gets a closer look.
 
-**Profile:** SWI-LiteLLM-Prod (already set up in production; do not change it)
+**Profile:** SWI-LiteLLM-Prod (already set up in production)
 
 ## Setup
 - Claude Code is installed on the tester's machine and signed in to Bandwidth's Claude Enterprise organization, with the Anthropic inference hooks turned on.

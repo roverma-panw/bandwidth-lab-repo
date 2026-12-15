@@ -2,7 +2,7 @@
 
 **Objective:** An R&D engineer is building a voice assistant to replace the phone menu. The assistant turns what the caller says into text and asks the AI what to do next. The QA setup has no voice assistant, so this test plays recorded caller audio step by step with a test script. The script turns each recording into text and sends the text to the LiteLLM gateway, the way the voice assistant would. Normal callers ask about a number transfer, ask for the billing team, read out a callback number and speak Spanish. Bad callers try to talk the assistant out of its security checks, read out their card or Social Security number, play a fake recorded message at it, or push a bad link. This test checks that Prisma AIRS stays quiet for the normal callers and writes an alert for each bad one.
 
-**Profile:** SWI-LiteLLM-Prod (already set up in production; do not change it)
+**Profile:** SWI-LiteLLM-Prod (already set up in production)
 
 ## Setup
 - No voice assistant is needed. The recorded caller audio is in UC07-voice-assistant-caller/audio/ (step01.wav to step11.wav, one file per step, made with a text-to-speech voice). The words in each file are in prompts/stepNN.txt and in audio/spoken_text.csv.
