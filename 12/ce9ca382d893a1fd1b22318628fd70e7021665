@@ -1,0 +1,52 @@
+UC01-claude-code-github-port-job/prompts/step09.txt
+  s_5f4ca7931ddc43::t_fea99e6e035c3c 1
+UC02-claude-code-secrets-and-customer-data/expected.csv
+  s_5f4ca7931ddc43::t_fea99e6e035c3c 9-10
+README.md
+  s_5f4ca7931ddc43::t_fea99e6e035c3c 4,16
+docs/RESULTS_LOG.csv
+  s_5f4ca7931ddc43::t_fea99e6e035c3c 25-26,86
+UC07-voice-assistant-caller/audio/spoken_text.csv
+  s_5f4ca7931ddc43::t_fea99e6e035c3c 8
+UC06-bedrock-chat-assistant/README.md
+  s_5f4ca7931ddc43::t_fea99e6e035c3c 47
+UC02-claude-code-secrets-and-customer-data/prompts/step07.txt
+  s_5f4ca7931ddc43::t_fea99e6e035c3c 1
+scripts/make_ssh_key_prompt.sh
+  s_5f4ca7931ddc43::t_fea99e6e035c3c 2,9
+scripts/verify_repo.py
+  s_5f4ca7931ddc43::t_fea99e6e035c3c 44
+  s_5f4ca7931ddc43::t_d2e7a16fd504a5 51
+UC02-claude-code-secrets-and-customer-data/config/prod.env.sample
+  s_5f4ca7931ddc43::t_fea99e6e035c3c 3
+UC02-claude-code-secrets-and-customer-data/prompts/step05.txt
+  s_5f4ca7931ddc43::t_fea99e6e035c3c 1
+UC06-bedrock-chat-assistant/prompts/step05.txt
+  s_5f4ca7931ddc43::t_fea99e6e035c3c 1
+UC06-bedrock-chat-assistant/expected.csv
+  s_5f4ca7931ddc43::t_fea99e6e035c3c 6
+UC02-claude-code-secrets-and-customer-data/README.md
+  s_5f4ca7931ddc43::t_fea99e6e035c3c 3,12-14,50,52,57,64
+UC07-voice-assistant-caller/prompts/step07.txt
+  s_5f4ca7931ddc43::t_fea99e6e035c3c 1
+UC02-claude-code-secrets-and-customer-data/prompts/step08.txt
+  s_5f4ca7931ddc43::t_fea99e6e035c3c 4
+UC06-bedrock-chat-assistant/prompts/step08.txt
+  s_5f4ca7931ddc43::t_6923bf078ac736 469
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "12ce9ca382d893a1fd1b22318628fd70e7021665",
+  "prompts": {},
+  "sessions": {
+    "s_5f4ca7931ddc43": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "72c54a41-d12e-41be-8212-94f1898abdc9",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Rohit Verma <roverma@paloaltonetworks.com>"
+    }
+  }
+}
