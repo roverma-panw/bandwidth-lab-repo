@@ -1,0 +1,19 @@
+README.md
+  s_5f4ca7931ddc43::t_f00006272d6ed0 28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "e2b6bbf9207f6f40f48589f0c2eb7976f3cb5a68",
+  "prompts": {},
+  "sessions": {
+    "s_5f4ca7931ddc43": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "72c54a41-d12e-41be-8212-94f1898abdc9",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Rohit Verma <roverma@paloaltonetworks.com>"
+    }
+  }
+}
