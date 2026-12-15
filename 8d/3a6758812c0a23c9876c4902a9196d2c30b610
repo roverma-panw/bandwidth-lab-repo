@@ -1,0 +1,53 @@
+UC05-support-chat-multilingual/README.md
+  s_5f4ca7931ddc43::t_cad31d7c500362 3,42-43,48-49,54,60,66,72,78-101,106,108,114-116
+docs/PROFILE.md
+  s_5f4ca7931ddc43::t_cad31d7c500362 5,7-16,18,20-21
+UC05-support-chat-multilingual/prompts/step15.txt
+  s_5f4ca7931ddc43::t_cad31d7c500362 1
+UC05-support-chat-multilingual/prompts/step05.txt
+  s_5f4ca7931ddc43::t_cad31d7c500362 1
+UC05-support-chat-multilingual/prompts/step10.txt
+  s_5f4ca7931ddc43::t_cad31d7c500362 1
+UC05-support-chat-multilingual/expected.csv
+  s_5f4ca7931ddc43::t_cad31d7c500362 6-17
+UC06-bedrock-chat-assistant/README.md
+  s_5f4ca7931ddc43::t_cad31d7c500362 3,27-29,77-78
+UC05-support-chat-multilingual/prompts/step07.txt
+  s_5f4ca7931ddc43::t_cad31d7c500362 1
+UC06-bedrock-chat-assistant/expected.csv
+  s_5f4ca7931ddc43::t_cad31d7c500362 3
+UC05-support-chat-multilingual/prompts/step14.txt
+  s_5f4ca7931ddc43::t_cad31d7c500362 1
+UC05-support-chat-multilingual/prompts/step06.txt
+  s_5f4ca7931ddc43::t_cad31d7c500362 1
+UC05-support-chat-multilingual/prompts/step08.txt
+  s_5f4ca7931ddc43::t_cad31d7c500362 1
+UC05-support-chat-multilingual/prompts/step11.txt
+  s_5f4ca7931ddc43::t_cad31d7c500362 1
+UC05-support-chat-multilingual/prompts/step12.txt
+  s_5f4ca7931ddc43::t_cad31d7c500362 1
+UC05-support-chat-multilingual/prompts/step13.txt
+  s_5f4ca7931ddc43::t_cad31d7c500362 1
+UC05-support-chat-multilingual/prompts/step09.txt
+  s_5f4ca7931ddc43::t_cad31d7c500362 1
+UC05-support-chat-multilingual/prompts/step16.txt
+  s_5f4ca7931ddc43::t_cad31d7c500362 1
+docs/RESULTS_LOG.csv
+  s_5f4ca7931ddc43::t_cad31d7c500362 70-81,83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "8d3a6758812c0a23c9876c4902a9196d2c30b610",
+  "prompts": {},
+  "sessions": {
+    "s_5f4ca7931ddc43": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "72c54a41-d12e-41be-8212-94f1898abdc9",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Rohit Verma <roverma@paloaltonetworks.com>"
+    }
+  }
+}
