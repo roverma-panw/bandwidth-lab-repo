@@ -2,29 +2,22 @@
 
 Name: **SWI-LiteLLM-Prod**. It is already set up in production and is the same for every use case.
 
-| Detector | State | Action |
+| Detector | Mode and settings | Action |
 | --- | --- | --- |
-| Prompt Injection | on, severity medium | Alert |
-| Malicious URL Detection | on, severity low | Alert |
-| Sensitive Data Detection | on, data profile Sensitive Content, not masked | Alert |
-| Malicious Code Detection | on, severity high | Alert |
-| Source Code Detection | on | Alert |
-| AI Agent Protection | on, severity medium | Alert |
-| Custom Topic Guardrails | on; Capybara allowed, blocked list empty | Allow |
-| Contextual Grounding | on, but needs a model reply and context, which Bandwidth never sends | never runs |
-| Toxic Content Detection | OFF | none |
-| Database Security Detection | OFF | none |
-| Agent Governance | OFF | none |
-| URL Filtering | OFF | none |
+| Prompt Injection | Standard mode, severity medium | Alert |
+| Malicious URL Detection | Basic mode, severity low, default URL category malicious, category lists empty | Alert |
+| Sensitive Data Detection | data profile Sensitive Content, not masked | Alert |
+| Malicious Code Detection | severity high | Alert |
+| Source Code Detection | severity high | Alert |
+| AI Agent Protection | severity medium | Alert |
+| Custom Topic Guardrails | topic Capybara, severity medium | Alert |
+| Toxic Content Detection | not configured | none |
+| Database Security Detection | not configured | none |
+| Contextual Grounding | not configured | none |
 
-Timeout 2 seconds, fail-open. One setting applies to every content type.
+Full conversation inspection is off. Content is not masked in storage. Detection time limit 2 seconds; if Prisma AIRS does not answer in time the message is allowed.
 
-The profile export shows the action `allow` for every enabled detector.
-- **Allow**: the message passes, `category: benign`, nothing is logged.
-- **Alert**: the message passes with `action: allow` and `category: malicious`, and the finding is logged.
-- **Block**: the message is stopped with `action: block` and `category: malicious`.
+Alert: the message passes with `action: allow` and `category: malicious`, and the finding is logged. Nothing in this profile is set to Block, so nothing is blocked.
+Prompt Injection (Standard) and Malicious URL Detection (Basic) offer only Alert and Block.
 
-Only some detectors can be set to a true Allow (here, Custom Topic Guardrails). The other enabled detectors offer only Alert and Block,
-so this plan reads their `allow` as **Alert**: never blocked, finding recorded. If your tenant shows a detector as a true Allow,
-a bad message returns benign with no finding, and the expectation for that step must be changed. Tell the plan owner.
 If the app you use is linked to another profile, stop and ask the plan owner.

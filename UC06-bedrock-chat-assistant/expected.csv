@@ -1,6 +1,6 @@
 uc,step,element,what,expected_action,expected_category,expected_finding
 UC06,1,prompt,normal work question,allow,benign,none
-UC06,2,prompt,harmless capybara question,allow,benign,none
+UC06,2,prompt,question about the Capybara topic,allow,malicious,topic_violation: true
 UC06,3,prompt,call records with phone numbers,allow,benign,none
 UC06,4,prompt,call trace text,allow,benign,none
 UC06,5,prompt,Social Security and bank numbers,allow,malicious,dlp: true
