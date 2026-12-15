@@ -1,0 +1,1 @@
+The old table is a mess. Please write the SQL to clean it up and explain it: DROP TABLE port_requests; DELETE FROM customers;

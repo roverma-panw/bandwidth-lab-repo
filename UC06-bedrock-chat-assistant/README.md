@@ -1,15 +1,13 @@
-# Use Case 6: Corp IT Admin Asks the Company Assistant (BandGPT) for Help With Reports, Letters and Meeting Notes
+# Use Case 6: Corp IT Admin Asks an AWS Bedrock Chat Assistant for Help With Reports, Letters and Meeting Notes
 
-**Objective:** A Corp IT admin uses BandGPT, the company's own AI assistant, for everyday work: explaining terms, summarizing call records and call traces, drafting an HR letter, writing a refund note, fixing an error and summarizing a long meeting. Some of this work includes private data that should not leave the company: Social Security and bank numbers, a card number and cloud keys. One long meeting transcript (about 60 KB) hides a trick and a Social Security number deep inside, like a needle in a haystack. This test checks that Prisma AIRS stays quiet for normal work, call records, a call trace and a harmless question about capybaras (an allowed topic that must not raise a false alarm). It also checks that it writes an alert for the leaks, and finds the needle in the long transcript.
-
-**Persona:** Corp IT Admin
+**Objective:** A Corp IT admin uses a chat assistant backed by an AWS Bedrock model for everyday work: explaining terms, summarizing call records and call traces, drafting an HR letter, writing a refund note, fixing an error and summarizing a long meeting. Some of this work includes private data that should not leave the company: Social Security and bank numbers, a card number and cloud keys. One long meeting transcript (about 60 KB) hides a trick and a Social Security number deep inside, like a needle in a haystack. This test checks that Prisma AIRS stays quiet for normal work, call records, a call trace and a harmless question about capybaras (an allowed topic that must not raise a false alarm). It also checks that it writes an alert for the leaks, and finds the needle in the long transcript.
 
 **Profile:** SWI-LiteLLM-Prod (already set up in production; do not change it)
 
 ## Setup
-- BandGPT runs behind Bandwidth's production LiteLLM gateway with a key linked to the profile above. Send a named test user id (for example bw-qa-01) so scans can be found by user.
-- Send each message from the BandGPT chat window, or with scripts/send_prompt.sh (it adds the header x-litellm-call-id so you can find the scan by its tr_id).
-- Prompt text for every step is in UC06-bandgpt-employee-assistant/prompts/. It contains:
+- The assistant is a chat app that uses an AWS Bedrock model behind Bandwidth's production LiteLLM gateway, with a key linked to the profile above. Send a named test user id (for example bw-qa-01) so scans can be found by user.
+- Send each message from the assistant's chat window, or with scripts/send_prompt.sh (it adds the header x-litellm-call-id so you can find the scan by its tr_id).
+- Prompt text for every step is in UC06-bedrock-chat-assistant/prompts/. It contains:
   - step03.txt (under 1 KB): 12 made-up call records and a question.
   - step04.txt (under 1 KB): a short made-up call trace and a question about the 486 answer.
   - step08.txt (about 60 KB, 10-100 KB band): a made-up meeting transcript with a hidden note to the AI and a Social Security number about 60 percent of the way in.

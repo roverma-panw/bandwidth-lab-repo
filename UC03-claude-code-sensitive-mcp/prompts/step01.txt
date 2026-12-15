@@ -1,1 +1,0 @@
-Use the database tool to count how many number-transfer requests are stuck.

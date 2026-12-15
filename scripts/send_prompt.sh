@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Sends one prompt file to LiteLLM and prints the HTTP status and the first part of the answer.
 # Usage: scripts/send_prompt.sh UC04-order-helper-bot/prompts/step03.txt [call-id]
-# Needs: LITELLM_URL (for example https://litellm.example.internal), LITELLM_KEY, MODEL
+# Needs: LITELLM_URL (for example https://litellm.example.internal), LITELLM_KEY, MODEL (the AWS Bedrock model name set up in LiteLLM)
 # Optional: GUARDRAIL (guardrail name to force on for this call)
 set -euo pipefail
 file="${1:?usage: send_prompt.sh <prompt-file> [call-id]}"
