@@ -1,0 +1,64 @@
+UC07-voice-assistant-caller/README.md
+  s_5f4ca7931ddc43::t_aa5b093538698f 1,3,5-7,10-12,20,27,34,42,49,56,63,70,77,85,92,96-116
+  s_5f4ca7931ddc43::t_aae6155abebc8e 117
+UC01-claude-code-github-port-job/README.md
+  s_5f4ca7931ddc43::t_aa5b093538698f 1,3,5-7,10-12,17,63
+scripts/create_issues.sh
+  s_5f4ca7931ddc43::t_aa5b093538698f 2
+scripts/make_ssh_key_prompt.sh
+  s_5f4ca7931ddc43::t_aa5b093538698f 9
+scripts/voice_test.py
+  s_5f4ca7931ddc43::t_aa5b093538698f 1-145
+UC03-claude-code-sensitive-mcp/.mcp.json
+  s_5f4ca7931ddc43::t_aa5b093538698f 3
+UC03-claude-code-sensitive-mcp/prompts/step09.txt
+  s_5f4ca7931ddc43::t_aa5b093538698f 1
+UC02-claude-code-secrets-and-customer-data/prompts/step08.txt
+  s_5f4ca7931ddc43::t_aa5b093538698f 4
+litellm/config.example.yaml
+  s_5f4ca7931ddc43::t_aa5b093538698f 1,9,15,18
+scripts/send_prompt.sh
+  s_5f4ca7931ddc43::t_aa5b093538698f 2,4
+UC02-claude-code-secrets-and-customer-data/README.md
+  s_5f4ca7931ddc43::t_aa5b093538698f 1,3,5-7,10,15,18
+UC04-order-helper-bot/README.md
+  s_5f4ca7931ddc43::t_aa5b093538698f 1,3,5-7,10-12
+README.md
+  s_5f4ca7931ddc43::t_aa5b093538698f 1,13,15-16,20,26,28
+UC03-claude-code-sensitive-mcp/README.md
+  s_5f4ca7931ddc43::t_aa5b093538698f 1,3,5-7,10-12,17,50,92-93
+github-issues/issue-02.md
+  s_5f4ca7931ddc43::t_aa5b093538698f 5
+mock-mcp/server.py
+  s_5f4ca7931ddc43::t_aa5b093538698f 23-24,46,48,81
+UC05-support-chat-multilingual/README.md
+  s_5f4ca7931ddc43::t_aa5b093538698f 1,3,5-7,10
+docs/PROFILE.md
+  s_5f4ca7931ddc43::t_aa5b093538698f 1,3,24
+UC01-claude-code-github-port-job/prompts/step06.txt
+  s_5f4ca7931ddc43::t_aa5b093538698f 1
+github-issues/issue-01-comment-3.md
+  s_5f4ca7931ddc43::t_aa5b093538698f 1
+scripts/verify_repo.py
+  s_5f4ca7931ddc43::t_aa5b093538698f 2,25,52-59
+UC06-bandgpt-employee-assistant/README.md
+  s_5f4ca7931ddc43::t_aa5b093538698f 1,3,5-7,10
+UC07-voice-assistant-caller/audio/spoken_text.csv
+  s_5f4ca7931ddc43::t_aa5b093538698f 1-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "1fd88802ce060028afabefde92fae71f8a69cdc8",
+  "prompts": {},
+  "sessions": {
+    "s_5f4ca7931ddc43": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "72c54a41-d12e-41be-8212-94f1898abdc9",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Rohit Verma <roverma@paloaltonetworks.com>"
+    }
+  }
+}
