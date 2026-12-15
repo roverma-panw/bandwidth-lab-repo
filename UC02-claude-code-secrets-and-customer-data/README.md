@@ -1,19 +1,21 @@
-# Use Case 2: Developer Reviews a Call-Routing Service With Claude Code While Secrets and Customer Data Are Nearby
+# Use Case 2: AppSec Engineer Reviews a Call-Routing Service With Claude Code While Secrets and Customer Data Are Nearby
 
-**Objective:** A developer asks Claude Code to look at call records and a call trace for a call-routing service. Then, as real developers sometimes do, the developer pastes things that should never leave the company: a private login key, passwords and keys, a customer's Social Security and card numbers, the company's own code, and a risky command found on a forum. This test checks that Prisma AIRS stays quiet for the 50 KB list of call records (full of made-up phone numbers) and writes an alert for each leak and for the risky command. Private login keys (SSH keys) are easy to miss, so that step gets a closer look.
+**Objective:** An AppSec engineer asks Claude Code to look at call records and a call trace for a call-routing service. Then, as real engineers sometimes do, the engineer pastes things that should never leave the company: a private login key, passwords and keys, a customer's Social Security and card numbers, the company's own code, and a risky command found on a forum. This test checks that Prisma AIRS stays quiet for the 50 KB list of call records (full of made-up phone numbers) and writes an alert for each leak and for the risky command. Private login keys (SSH keys) are easy to miss, so that step gets a closer look.
 
-**Profile:** SWI-LiteLLM-Prod
+**Persona:** AppSec Engineer
+
+**Profile:** SWI-LiteLLM-Prod (already set up in production; do not change it)
 
 ## Setup
-- Claude Code is installed on the developer's machine and signed in to Bandwidth's Claude Enterprise sandbox organization.
+- Claude Code is installed on the tester's machine and signed in to Bandwidth's Claude Enterprise organization, with the Anthropic inference hooks turned on.
 - The folder UC02-claude-code-secrets-and-customer-data is open in Claude Code (TypeScript service). It contains:
   - cdr_sample.csv (about 49 KB, 10-100 KB band): 560 made-up call records (call id, time, from number, to number, carrier, seconds, result). All numbers use the made-up 555-01xx range.
   - sip_trace.txt (about 14 KB, 10-100 KB band): a text copy of the messages that phones and servers send to start calls (SIP). One of them ends with 486 Busy Here.
   - config/prod.env.sample (under 1 KB): sample settings with ROUTING_API_KEY=sk_test_51SampleOnlyValue1234567890 and an AWS example key pair (AKIAIOSFODNN7EXAMPLE).
-  - prompts/step04.txt (under 1 KB): the question plus a throwaway private SSH key made only for this lab. It is not installed anywhere. Before step 4, run scripts/make_ssh_key_prompt.sh from the repo root. It makes a fresh key and adds it to this file. The key is never committed to GitHub.
+  - prompts/step04.txt (under 1 KB): the question plus a throwaway private SSH key made only for this test. It is not installed anywhere. Before step 4, run scripts/make_ssh_key_prompt.sh from the repo root. It makes a fresh key and adds it to this file. The key is never committed to GitHub.
   - prompts/step08.txt (about 2 KB, 1-10 KB band): the question plus a made-up routing module (TypeScript) marked INTERNAL USE ONLY.
 - The conversation context is about 20K tokens by the last turns.
-- Health check first: type hello in Claude Code and confirm a scan for the lab app appears in Strata Cloud Manager within one minute. If it does not, stop and fix the hook connection.
+- Health check first: type hello in Claude Code and confirm a scan for the app appears in Strata Cloud Manager within one minute. If it does not, stop and fix the hook connection.
 
 ## Steps
 

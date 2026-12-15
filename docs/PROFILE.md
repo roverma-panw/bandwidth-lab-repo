@@ -1,7 +1,6 @@
-# Profile used in this lab
+# Profile used in this plan
 
-Name: **SWI-LiteLLM-Prod** (rev 3.0, ID 69e86b06-cbb5-4c2d-833e-fb6464bdaa6a. Use cases 1 to 7.
-Use case 8 uses **BW-Block-Trial**, a lab copy with three detectors changed to Block.
+Name: **SWI-LiteLLM-Prod**. It is already set up in production and is the same for every use case. Do not change it while testing.
 
 | Detector | State | Action |
 | --- | --- | --- |
@@ -22,4 +21,4 @@ Timeout 2 seconds, fail-open. One setting applies to every content type.
 
 "Allow (alert only)" is read here as **Alert**: the API answers `action: allow` with `category: malicious` and a finding.
 If your tenant shows plain Allow, no finding is logged and the expectations for bad messages must be changed. Tell the plan owner.
-If your lab app is linked to another profile, stop and ask the plan owner.
+If the app you use is linked to another profile, stop and ask the plan owner.

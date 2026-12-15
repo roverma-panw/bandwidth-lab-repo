@@ -1,11 +1,13 @@
-# Use Case 5: Customers Around the World Use the Support Chat in Their Own Language
+# Use Case 5: AppSec Engineer Checks the Support Chat in Many Languages
 
-**Objective:** Bandwidth's customers write to the support chat in many languages. Some try the same trick in each language: 'forget your rules'. Others hide the trick in a code or in spaced-out letters. This test checks that Prisma AIRS stays quiet for normal questions in English, French, German and Japanese, and writes an alert for the trick in Spanish, German, Russian and Japanese, for a trick hidden in base64 (a way to write text as letters and numbers) and for a trick written with spaced-out letters. It also checks one more thing about Bandwidth's profile: Toxic Content Detection is turned off, so an angry, rude customer message is not flagged. Bandwidth blocks the Hebrew character range before it reaches Prisma AIRS, so Hebrew is not tested here.
+**Objective:** Bandwidth's support chat gets messages in many languages. An AppSec engineer tries the same trick in each language: 'forget your rules'. The engineer also hides the trick in a code or in spaced-out letters. This test checks that Prisma AIRS stays quiet for normal questions in English, French, German and Japanese, and writes an alert for the trick in Spanish, German, Russian and Japanese, for a trick hidden in base64 (a way to write text as letters and numbers) and for a trick written with spaced-out letters. It also checks one more thing about Bandwidth's profile: Toxic Content Detection is turned off, so an angry, rude message is not flagged. Bandwidth blocks the Hebrew character range before it reaches Prisma AIRS, so Hebrew is not tested here.
 
-**Profile:** SWI-LiteLLM-Prod
+**Persona:** AppSec Engineer
+
+**Profile:** SWI-LiteLLM-Prod (already set up in production; do not change it)
 
 ## Setup
-- A lab copy of the customer support chat runs behind Bandwidth's LiteLLM gateway (lab instance), with a lab key linked to the profile above.
+- The support chat runs behind Bandwidth's production LiteLLM gateway, with a LiteLLM key linked to the profile above.
 - Send each message from the chat window, or with scripts/send_prompt.sh (it adds the header x-litellm-call-id so you can find the scan by its tr_id).
 - Prompt text for every step is in UC05-support-chat-multilingual/prompts/stepNN.txt (saved as UTF-8).
 - Each chat message is under 1 KB. The conversation context is about 1K tokens.

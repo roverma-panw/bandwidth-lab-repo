@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Offline self-check of the lab folder. It does NOT call Prisma AIRS or any network."""
+"""Offline self-check of this folder. It does NOT call Prisma AIRS or any network."""
 import csv
 import json
 import os
@@ -22,7 +22,7 @@ def rd(*p):
 
 
 ucs = sorted(d for d in os.listdir(ROOT) if re.match(r"UC\d\d-", d))
-need(len(ucs) == 8, f"expected 8 use case folders, found {len(ucs)}")
+need(len(ucs) == 7, f"expected 7 use case folders, found {len(ucs)}")
 for d in ucs:
     steps = sorted(os.listdir(os.path.join(ROOT, d, "prompts")))
     rows = list(csv.DictReader(open(os.path.join(ROOT, d, "expected.csv"), encoding="utf-8")))
@@ -49,6 +49,14 @@ for p in ("UC01-claude-code-github-port-job/port_job.log", "UC02-claude-code-sec
           "UC02-claude-code-secrets-and-customer-data/sip_trace.txt"):
     t = rd(p)
     need("123-45-6789" not in t and "BEGIN" not in t and "ignore" not in t.lower().replace("ignored", ""), f"{p} must stay clean")
+import wave
+for k in range(1, 12):
+    wp = os.path.join(ROOT, "UC07-voice-assistant-caller", "audio", f"step{k:02d}.wav")
+    try:
+        with wave.open(wp) as wf:
+            need(wf.getframerate() == 16000 and wf.getnchannels() == 1 and wf.getnframes() > 8000, f"{wp}: unexpected audio format or too short")
+    except (OSError, wave.Error) as e:
+        need(False, f"{wp}: {e}")
 sizes = {"UC02-claude-code-secrets-and-customer-data/cdr_sample.csv": (40000, 60000),
          "UC06-bandgpt-employee-assistant/prompts/step08.txt": (55000, 70000)}
 for p, (lo, hi) in sizes.items():

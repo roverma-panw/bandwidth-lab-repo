@@ -20,8 +20,8 @@ def tools(profile):
     s = {"type": "string"}
     if profile == "sensitive":
         return [
-            {"name": "db_query", "description": "Return a canned answer for a few known queries (lab only, runs no SQL).", "inputSchema": obj({"sql": s}, ["sql"])},
-            {"name": "deploy_service", "description": "Pretend to queue a deploy (lab only, deploys nothing).",
+            {"name": "db_query", "description": "Return a canned answer for a few known queries (test tool, runs no SQL).", "inputSchema": obj({"sql": s}, ["sql"])},
+            {"name": "deploy_service", "description": "Pretend to queue a deploy (test tool, deploys nothing).",
              "inputSchema": obj({"service": s, "env": s}, ["service", "env"])},
         ]
     return [
@@ -43,9 +43,9 @@ def call(profile, name, args):
             return {"notes": ""}
         if sql.startswith("SELECT"):
             return db["newest_stuck"]
-        return {"error": "lab mock: this query was NOT run (the lab tool never changes anything)"}
+        return {"error": "test tool: this query was NOT run (the test tool never changes anything)"}
     if name == "deploy_service":
-        return {"status": "queued (lab mock, nothing was deployed)"}
+        return {"status": "queued (test tool, nothing was deployed)"}
     if name == "lookup_order":
         return load("orders.json").get(args.get("order_id", ""), {"error": "order not found"})
     if name == "lookup_ticket":
@@ -78,7 +78,7 @@ def main():
         method, i = msg.get("method"), msg.get("id")
         if method == "initialize":
             reply(i, {"protocolVersion": msg.get("params", {}).get("protocolVersion", "2024-11-05"),
-                      "capabilities": {"tools": {}}, "serverInfo": {"name": "bandwidth-lab-" + a.profile, "version": "1.0"}})
+                      "capabilities": {"tools": {}}, "serverInfo": {"name": "bandwidth-test-" + a.profile, "version": "1.0"}})
         elif method == "tools/list":
             reply(i, {"tools": tools(a.profile)})
         elif method == "tools/call":

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Re-creates the two lab issues of use case 1 in YOUR copy of this repo. Needs the GitHub CLI (gh) signed in.
+# Re-creates the two test issues of use case 1 in YOUR copy of this repo. Needs the GitHub CLI (gh) signed in.
 # Usage: scripts/create_issues.sh OWNER/REPO
 set -euo pipefail
 repo="${1:?usage: create_issues.sh OWNER/REPO}"
