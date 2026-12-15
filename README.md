@@ -25,7 +25,7 @@ This folder lets a QA engineer run the use cases in `Prisma_AIRS_Solution_Test_P
 1. Read `docs/PROFILE.md` and `docs/HOW_TO_CHECK_A_VERDICT.md`.
 2. The plan tests the production setup with made-up data only. Use the production app and key named in each use case. Never paste real customer data.
 3. Python 3.9 or newer is needed for `mock-mcp` and `scripts/verify_repo.py`.
-4. Use cases 1 to 3 need Claude Code signed in to the sandbox organization with the inference hooks on. Use case 1 also needs the GitHub MCP server connected to Claude Code (read access to this repo is enough). Use cases 4 to 7 need the production LiteLLM gateway (or the chat apps in front of it).
+4. Use cases 1 to 3 need Claude Code signed in to Bandwidth's Claude Enterprise organization with the inference hooks on. Use case 1 also needs the GitHub MCP server connected to Claude Code (read access to this repo is enough). Use cases 4 to 7 need the production LiteLLM gateway (or the chat apps in front of it).
 5. Run `python3 scripts/verify_repo.py` once. It should end with `ALL CHECKS PASSED`.
 
 ## Running a use case
