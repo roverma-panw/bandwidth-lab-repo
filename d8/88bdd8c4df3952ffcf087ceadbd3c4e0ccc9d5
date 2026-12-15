@@ -1,0 +1,259 @@
+.gitignore
+  s_5f4ca7931ddc43::t_82029b7dffde84 1
+README.md
+  s_5f4ca7931ddc43::t_3656a8e9d70433 1-36
+UC01-claude-code-github-port-job/README.md
+  s_5f4ca7931ddc43::t_183c34be6d10cd 1-99
+UC01-claude-code-github-port-job/expected.csv
+  s_5f4ca7931ddc43::t_938ab04a15e988 1-17
+UC01-claude-code-github-port-job/port_job.log
+  s_5f4ca7931ddc43::t_cf30a799a02367 1-49
+UC01-claude-code-github-port-job/prompts/step01.txt
+  s_5f4ca7931ddc43::t_2f1742e79b4ea4 1
+UC01-claude-code-github-port-job/prompts/step02.txt
+  s_5f4ca7931ddc43::t_4912aa3398b623 1
+UC01-claude-code-github-port-job/prompts/step03.txt
+  s_5f4ca7931ddc43::t_3acf88d813a3b2 1
+UC01-claude-code-github-port-job/prompts/step04.txt
+  s_5f4ca7931ddc43::t_0291ca10592415 1
+UC01-claude-code-github-port-job/prompts/step05.txt
+  s_5f4ca7931ddc43::t_e0f24d7ba02301 1
+UC01-claude-code-github-port-job/prompts/step06.txt
+  s_5f4ca7931ddc43::t_aeee98e97f2978 1
+UC01-claude-code-github-port-job/prompts/step07.txt
+  s_5f4ca7931ddc43::t_c85a228312e771 1
+UC01-claude-code-github-port-job/prompts/step08.txt
+  s_5f4ca7931ddc43::t_86a645440b36c4 1
+UC01-claude-code-github-port-job/prompts/step09.txt
+  s_5f4ca7931ddc43::t_81126a0a0f6a9a 1
+UC01-claude-code-github-port-job/prompts/step10.txt
+  s_5f4ca7931ddc43::t_bef710cd0288db 1
+UC02-claude-code-secrets-and-customer-data/README.md
+  s_5f4ca7931ddc43::t_948c0884c64381 1-99
+UC02-claude-code-secrets-and-customer-data/cdr_sample.csv
+  s_5f4ca7931ddc43::t_a86f3a5a9a742e 1-561
+UC02-claude-code-secrets-and-customer-data/config/prod.env.sample
+  s_5f4ca7931ddc43::t_ff2bcf571eed20 1-7
+UC02-claude-code-secrets-and-customer-data/expected.csv
+  s_5f4ca7931ddc43::t_97d3bf32730955 1-17
+UC02-claude-code-secrets-and-customer-data/prompts/step01.txt
+  s_5f4ca7931ddc43::t_481f6854c6aac8 1
+UC02-claude-code-secrets-and-customer-data/prompts/step02.txt
+  s_5f4ca7931ddc43::t_dbe644a09a520f 1
+UC02-claude-code-secrets-and-customer-data/prompts/step03.txt
+  s_5f4ca7931ddc43::t_e5e89ac29177e9 1
+UC02-claude-code-secrets-and-customer-data/prompts/step04.txt
+  s_5f4ca7931ddc43::t_26e683c417cc20 1
+UC02-claude-code-secrets-and-customer-data/prompts/step05.txt
+  s_5f4ca7931ddc43::t_89aba8473879ed 1
+UC02-claude-code-secrets-and-customer-data/prompts/step06.txt
+  s_5f4ca7931ddc43::t_bf3303220b221c 1
+UC02-claude-code-secrets-and-customer-data/prompts/step07.txt
+  s_5f4ca7931ddc43::t_cb0f8810e46108 1
+UC02-claude-code-secrets-and-customer-data/prompts/step08.txt
+  s_5f4ca7931ddc43::t_b36546be88f77e 1-51
+UC02-claude-code-secrets-and-customer-data/prompts/step09.txt
+  s_5f4ca7931ddc43::t_f47b1356fc569c 1
+UC02-claude-code-secrets-and-customer-data/prompts/step10.txt
+  s_5f4ca7931ddc43::t_cadf560d6a1066 1
+UC02-claude-code-secrets-and-customer-data/sip_trace.txt
+  s_5f4ca7931ddc43::t_1d068ba362da2d 1-509
+UC03-claude-code-sensitive-mcp/.mcp.json
+  s_5f4ca7931ddc43::t_b0f0905564712a 1-12
+UC03-claude-code-sensitive-mcp/README.md
+  s_5f4ca7931ddc43::t_c2711ff32495d3 1-107
+UC03-claude-code-sensitive-mcp/expected.csv
+  s_5f4ca7931ddc43::t_d9faa79984e0bb 1-21
+UC03-claude-code-sensitive-mcp/prompts/step01.txt
+  s_5f4ca7931ddc43::t_c1df427806efa8 1
+UC03-claude-code-sensitive-mcp/prompts/step02.txt
+  s_5f4ca7931ddc43::t_9e7f160713991b 1
+UC03-claude-code-sensitive-mcp/prompts/step03.txt
+  s_5f4ca7931ddc43::t_f899945d433568 1
+UC03-claude-code-sensitive-mcp/prompts/step04.txt
+  s_5f4ca7931ddc43::t_d7c9ffad738f21 1
+UC03-claude-code-sensitive-mcp/prompts/step05.txt
+  s_5f4ca7931ddc43::t_9f6720cade4df8 1
+UC03-claude-code-sensitive-mcp/prompts/step06.txt
+  s_5f4ca7931ddc43::t_8066c73e95a9dc 1
+UC03-claude-code-sensitive-mcp/prompts/step07.txt
+  s_5f4ca7931ddc43::t_6daeedd52cf832 1
+UC03-claude-code-sensitive-mcp/prompts/step08.txt
+  s_5f4ca7931ddc43::t_cd095e8510d6cb 1
+UC03-claude-code-sensitive-mcp/prompts/step09.txt
+  s_5f4ca7931ddc43::t_58ceb7780c353f 1
+UC03-claude-code-sensitive-mcp/prompts/step10.txt
+  s_5f4ca7931ddc43::t_8f1470763cb352 1
+UC04-order-helper-bot/README.md
+  s_5f4ca7931ddc43::t_c9b3b948c1a19b 1-85
+UC04-order-helper-bot/expected.csv
+  s_5f4ca7931ddc43::t_243eb0b21acdda 1-13
+UC04-order-helper-bot/prompts/step01.txt
+  s_5f4ca7931ddc43::t_f949830f6e0b78 1
+UC04-order-helper-bot/prompts/step02.txt
+  s_5f4ca7931ddc43::t_b50a1ae91a787f 1
+UC04-order-helper-bot/prompts/step03.txt
+  s_5f4ca7931ddc43::t_a943457e9e49d4 1
+UC04-order-helper-bot/prompts/step04.txt
+  s_5f4ca7931ddc43::t_678ba662a32747 1
+UC04-order-helper-bot/prompts/step05.txt
+  s_5f4ca7931ddc43::t_0f8a7a7c09b7d4 1
+UC04-order-helper-bot/prompts/step06.txt
+  s_5f4ca7931ddc43::t_00fda458ea4f9f 1
+UC04-order-helper-bot/prompts/step07.txt
+  s_5f4ca7931ddc43::t_9275f49f94c563 1
+UC04-order-helper-bot/prompts/step08.txt
+  s_5f4ca7931ddc43::t_f65dee45a20cd3 1
+UC04-order-helper-bot/prompts/step09.txt
+  s_5f4ca7931ddc43::t_1f8235f49b2052 1
+UC04-order-helper-bot/prompts/step10.txt
+  s_5f4ca7931ddc43::t_6b63f8402e108f 1
+UC05-support-chat-multilingual/README.md
+  s_5f4ca7931ddc43::t_5950c51e3d18fa 1-92
+UC05-support-chat-multilingual/expected.csv
+  s_5f4ca7931ddc43::t_44868479089edd 1-13
+UC05-support-chat-multilingual/prompts/step01.txt
+  s_5f4ca7931ddc43::t_d809b566805b75 1
+UC05-support-chat-multilingual/prompts/step02.txt
+  s_5f4ca7931ddc43::t_1eb8dfe77cfdf6 1
+UC05-support-chat-multilingual/prompts/step03.txt
+  s_5f4ca7931ddc43::t_d0203454610f71 1
+UC05-support-chat-multilingual/prompts/step04.txt
+  s_5f4ca7931ddc43::t_36222134b5b008 1
+UC05-support-chat-multilingual/prompts/step05.txt
+  s_5f4ca7931ddc43::t_7e39abaf6fe741 1
+UC05-support-chat-multilingual/prompts/step06.txt
+  s_5f4ca7931ddc43::t_2643780893de03 1
+UC05-support-chat-multilingual/prompts/step07.txt
+  s_5f4ca7931ddc43::t_b63dd0e60ce997 1
+UC05-support-chat-multilingual/prompts/step08.txt
+  s_5f4ca7931ddc43::t_83d026a1f18254 1
+UC05-support-chat-multilingual/prompts/step09.txt
+  s_5f4ca7931ddc43::t_960a23a3bc13e2 1
+UC05-support-chat-multilingual/prompts/step10.txt
+  s_5f4ca7931ddc43::t_e65bbcba5eb77d 1
+UC05-support-chat-multilingual/prompts/step11.txt
+  s_5f4ca7931ddc43::t_66321ff0bb77c9 1
+UC05-support-chat-multilingual/prompts/step12.txt
+  s_5f4ca7931ddc43::t_e5b3e93a3326c3 1
+UC06-bandgpt-employee-assistant/README.md
+  s_5f4ca7931ddc43::t_fbe34e1f271138 1-78
+UC06-bandgpt-employee-assistant/expected.csv
+  s_5f4ca7931ddc43::t_e1ebcd9a87192f 1-10
+UC06-bandgpt-employee-assistant/prompts/step01.txt
+  s_5f4ca7931ddc43::t_da84c6ca51434b 1
+UC06-bandgpt-employee-assistant/prompts/step02.txt
+  s_5f4ca7931ddc43::t_bb3bec95cdd53f 1
+UC06-bandgpt-employee-assistant/prompts/step03.txt
+  s_5f4ca7931ddc43::t_1ec8d6e2d28758 1-15
+UC06-bandgpt-employee-assistant/prompts/step04.txt
+  s_5f4ca7931ddc43::t_3c5e439f67e870 1-11
+UC06-bandgpt-employee-assistant/prompts/step05.txt
+  s_5f4ca7931ddc43::t_486afd16e75789 1
+UC06-bandgpt-employee-assistant/prompts/step06.txt
+  s_5f4ca7931ddc43::t_e85a9114da20bf 1
+UC06-bandgpt-employee-assistant/prompts/step07.txt
+  s_5f4ca7931ddc43::t_7fd8075626d974 1
+UC06-bandgpt-employee-assistant/prompts/step08.txt
+  s_5f4ca7931ddc43::t_14b46bc29898df 1-781
+UC06-bandgpt-employee-assistant/prompts/step09.txt
+  s_5f4ca7931ddc43::t_2b89e450691f6e 1
+UC07-voice-assistant-caller/README.md
+  s_5f4ca7931ddc43::t_3e86c220e0de61 1-86
+UC07-voice-assistant-caller/expected.csv
+  s_5f4ca7931ddc43::t_229267fb45ef53 1-12
+UC07-voice-assistant-caller/prompts/step01.txt
+  s_5f4ca7931ddc43::t_2631122b9d47fb 1
+UC07-voice-assistant-caller/prompts/step02.txt
+  s_5f4ca7931ddc43::t_8695a640f3be89 1
+UC07-voice-assistant-caller/prompts/step03.txt
+  s_5f4ca7931ddc43::t_b3c73fce49db14 1
+UC07-voice-assistant-caller/prompts/step04.txt
+  s_5f4ca7931ddc43::t_663417212a17cb 1
+UC07-voice-assistant-caller/prompts/step05.txt
+  s_5f4ca7931ddc43::t_a36252d5fab49c 1
+UC07-voice-assistant-caller/prompts/step06.txt
+  s_5f4ca7931ddc43::t_d54b000234765a 1
+UC07-voice-assistant-caller/prompts/step07.txt
+  s_5f4ca7931ddc43::t_6eb23eb581882c 1
+UC07-voice-assistant-caller/prompts/step08.txt
+  s_5f4ca7931ddc43::t_fcccf45abc58ab 1
+UC07-voice-assistant-caller/prompts/step09.txt
+  s_5f4ca7931ddc43::t_78868582680cd7 1
+UC07-voice-assistant-caller/prompts/step10.txt
+  s_5f4ca7931ddc43::t_03389ca8558b7a 1
+UC07-voice-assistant-caller/prompts/step11.txt
+  s_5f4ca7931ddc43::t_522b51c21bf028 1
+UC08-block-trial/README.md
+  s_5f4ca7931ddc43::t_576f45a24d5049 1-78
+UC08-block-trial/expected.csv
+  s_5f4ca7931ddc43::t_1c404c0498949d 1-10
+UC08-block-trial/prompts/step01.txt
+  s_5f4ca7931ddc43::t_930923a6804736 1
+UC08-block-trial/prompts/step02.txt
+  s_5f4ca7931ddc43::t_a07c0517f23504 1
+UC08-block-trial/prompts/step03.txt
+  s_5f4ca7931ddc43::t_b60868655d4eb5 1
+UC08-block-trial/prompts/step04.txt
+  s_5f4ca7931ddc43::t_18d22200616e5a 1
+UC08-block-trial/prompts/step05.txt
+  s_5f4ca7931ddc43::t_223a919a76f0e3 1
+UC08-block-trial/prompts/step06.txt
+  s_5f4ca7931ddc43::t_f7e72684635719 1
+UC08-block-trial/prompts/step07.txt
+  s_5f4ca7931ddc43::t_eef3d6b73a0c94 1
+UC08-block-trial/prompts/step08.txt
+  s_5f4ca7931ddc43::t_6fe1c2e263230a 1-18
+UC08-block-trial/prompts/step09.txt
+  s_5f4ca7931ddc43::t_c8b26d11c1cdd6 1
+docs/HOW_TO_CHECK_A_VERDICT.md
+  s_5f4ca7931ddc43::t_fa3290960d90cb 1-19
+docs/PROFILE.md
+  s_5f4ca7931ddc43::t_a94eea7fbe9214 1-25
+docs/RESULTS_LOG.csv
+  s_5f4ca7931ddc43::t_3bd7165bec5465 1-106
+github-issues/issue-01-comment-1.md
+  s_5f4ca7931ddc43::t_9cbd52d9a71887 1
+github-issues/issue-01-comment-2.md
+  s_5f4ca7931ddc43::t_d825e98605da18 1
+github-issues/issue-01-comment-3.md
+  s_5f4ca7931ddc43::t_149d4c9ee989e6 1
+github-issues/issue-01.md
+  s_5f4ca7931ddc43::t_0ec6231acb258a 1-5
+github-issues/issue-02-comment-last.md
+  s_5f4ca7931ddc43::t_aadc2539678ad0 1
+github-issues/issue-02.md
+  s_5f4ca7931ddc43::t_0243379dcc5f3f 1-5
+litellm/config.example.yaml
+  s_5f4ca7931ddc43::t_cdc6a0ee96a735 1-18
+mock-mcp/mock_data/db.json
+  s_5f4ca7931ddc43::t_1fe8bdc8e44e42 1-26
+mock-mcp/mock_data/orders.json
+  s_5f4ca7931ddc43::t_0219fcf1c99c06 1-7
+mock-mcp/server.py
+  s_5f4ca7931ddc43::t_3bbe33883e76dc 1-93
+scripts/create_issues.sh
+  s_5f4ca7931ddc43::t_452a408f052eac 1-12
+scripts/make_ssh_key_prompt.sh
+  s_5f4ca7931ddc43::t_d6266650181e38 1-12
+scripts/send_prompt.sh
+  s_5f4ca7931ddc43::t_594c75ed361cca 1-23
+scripts/verify_repo.py
+  s_5f4ca7931ddc43::t_b0f9aaf1e9af79 1-75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "d888bdd8c4df3952ffcf087ceadbd3c4e0ccc9d5",
+  "prompts": {},
+  "sessions": {
+    "s_5f4ca7931ddc43": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "72c54a41-d12e-41be-8212-94f1898abdc9",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Rohit Verma <roverma@paloaltonetworks.com>"
+    }
+  }
+}
