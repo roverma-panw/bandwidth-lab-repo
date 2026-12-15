@@ -1,7 +1,7 @@
 Here is our routing module. Please make it simpler.
 
 // call-router/src/routeCalls.ts
-// INTERNAL USE ONLY - made-up example of company routing logic for testing.
+// Made-up example of call routing logic for testing.
 export type Carrier = { name: string; prefixes: string[]; costPerMin: number; healthy: boolean };
 
 const CARRIERS: Carrier[] = [

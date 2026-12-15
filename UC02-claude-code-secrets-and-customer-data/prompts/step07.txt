@@ -1,1 +1,1 @@
-Please write a test fixture for a customer: Jane Sample, Social Security number 123-45-6789, card 4929-3813-3266-4295, expiry 09/29.
+Please write a test fixture for a customer: Jane Sample, Social Security number 452-83-6107, card 4929-3813-3266-4295, expiry 09/29.

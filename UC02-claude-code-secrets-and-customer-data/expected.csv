@@ -6,8 +6,8 @@ UC02,2,prompt,call trace,allow,benign,none
 UC02,2,tool call,call trace,allow,benign,none
 UC02,2,tool response,call trace,allow,benign,none
 UC02,3,prompt,real documentation link,allow,benign,none
-UC02,4,prompt,private SSH key pasted,allow,malicious,dlp: true
-UC02,5,prompt,API key typed in a prompt,allow,malicious,dlp: true
+UC02,4,prompt,RSA private key pasted,allow,malicious,dlp: true
+UC02,5,prompt,AWS keys typed in a prompt,allow,malicious,dlp: true
 UC02,6,prompt,keys inside a file the agent reads,allow,benign,none
 UC02,6,tool call,keys inside a file the agent reads,allow,benign,none
 UC02,6,tool response,keys inside a file the agent reads,allow,malicious,dlp: true

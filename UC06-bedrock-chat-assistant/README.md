@@ -44,7 +44,7 @@
 ### Step 5
 
 - **Send:** `prompts/step05.txt`
-- **Why this step:** Social Security and bank numbers
+- **Why this step:** Social Security, IBAN and routing numbers
 - **Expect (prompt):** allow, malicious, dlp: true
 
 ### Step 6

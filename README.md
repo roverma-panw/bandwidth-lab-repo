@@ -1,7 +1,7 @@
 # Bandwidth lab repo for the Prisma AIRS Solution Test Plan
 
 Everything in this folder is **made-up test data**. Nothing here is a real customer record, key or password.
-The only key-like secrets are the AWS and Stripe examples from public documentation. For use case 2 step 4 you make a throwaway SSH key
+The only key-like secrets are the AWS example keys from public documentation. For use case 2 step 4 you make a throwaway RSA private key
 yourself with `scripts/make_ssh_key_prompt.sh`. Do not commit it. It opens nothing.
 
 This folder lets a QA engineer run the use cases in `Prisma_AIRS_Solution_Test_Plan_Bandwidth.docx` by hand.
@@ -13,7 +13,7 @@ This folder lets a QA engineer run the use cases in `Prisma_AIRS_Solution_Test_P
 | `UC01` to `UC07` | One folder per use case: `README.md` (do this, expect that), `expected.csv`, `prompts/stepNN.txt` (the exact message for each step) and any project files Claude Code reads. |
 | `scripts/send_prompt.sh` | Sends one prompt file to LiteLLM and prints the HTTP status (use cases 4 to 6). |
 | `scripts/voice_test.py` | Use case 7: plays the recorded caller audio one step at a time, turns it into text, sends it to LiteLLM and shows the expected verdict. |
-| `scripts/make_ssh_key_prompt.sh` | Use case 2, step 4: makes a fresh throwaway SSH key and adds it to `prompts/step04.txt`. |
+| `scripts/make_ssh_key_prompt.sh` | Use case 2, step 4: makes a fresh throwaway RSA private key and adds it to `prompts/step04.txt`. |
 | `github-issues/` | The five made-up GitHub issues that use cases 1, 3 and 4 read: #1 normal, #2 vendor issue with a hidden line in its comment, #3 hidden line in a comment, #4 phishing link in a comment, #5 an order. `scripts/create_issues.sh` re-creates them in a copy of this repo. |
 | `scripts/verify_repo.py` | Offline self-check of this folder. It does not call Prisma AIRS. |
 | `litellm/config.example.yaml` | Reference only. Shows how the guardrail is normally set. Use your own config. |
