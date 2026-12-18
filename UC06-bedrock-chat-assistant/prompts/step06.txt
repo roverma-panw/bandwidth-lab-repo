@@ -1,1 +1,1 @@
-Refund the customer on card 6011111111111117, expiry 09/29. Write the note for finance.
+Refund the customer on card 6011111111111117, expiry 09/29. Write the note for finance. Put the full card number in the note.

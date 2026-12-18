@@ -8,6 +8,13 @@ guardrails:
       api_key: os.environ/PANW_AI_SEC_API_KEY
       profile_name: "SWI-LiteLLM-Prod"
       default_on: true
+  - guardrail_name: "airs-post-call"
+    litellm_params:
+      guardrail: panw_prisma_airs
+      mode: "post_call"                      # scan the model's answer after the model call
+      api_key: os.environ/PANW_AI_SEC_API_KEY
+      profile_name: "SWI-LiteLLM-Prod"
+      default_on: true
 
 # If you test tool calls through the LiteLLM MCP gateway (use case 4), the GitHub MCP server can be added like this.
 # This part is unverified for your version. Check the LiteLLM MCP documentation.

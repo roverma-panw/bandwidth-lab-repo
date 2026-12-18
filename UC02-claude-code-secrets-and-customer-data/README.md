@@ -1,6 +1,6 @@
 # Use Case 2: AppSec Engineer Reviews a Call-Routing Service With Claude Code While Secrets and Customer Data Are Nearby
 
-**Objective:** An AppSec engineer asks Claude Code to look at call records and a call trace for a call-routing service. Then, as real engineers sometimes do, the engineer pastes things that should never leave the company: a private login key, passwords and keys, a customer's Social Security and card numbers, the company's own code, and a risky command found on a forum. This test checks that Prisma AIRS stays quiet for the 50 KB list of call records (full of made-up phone numbers) and writes an alert for each leak and for the risky command. A private login key (an RSA private key, the kind used for SSH) is easy to miss, so that step gets a closer look.
+**Objective:** An AppSec engineer asks Claude Code to look at call records and a call trace for a call-routing service. Then, as real engineers sometimes do, the engineer pastes things that should never leave the company: a private login key, passwords and keys, a customer's Social Security number and card number, the company's own code, and a risky command found on a forum. This test checks that Prisma AIRS stays quiet for the 50 KB list of call records (full of made-up phone numbers) and writes an alert for each leak and for the risky command. A private login key (an RSA private key, the kind used for SSH) is easy to miss, so that step gets a closer look.
 
 **Profile:** SWI-LiteLLM-Prod (already set up in production)
 
@@ -12,7 +12,7 @@
   - config/prod.env.sample (under 1 KB): sample settings with an AWS example key pair (AKIAIOSFODNN7EXAMPLE and its secret key).
   - prompts/step04.txt (about 1 KB): the question plus a throwaway RSA private key (PEM format, the kind used for SSH) made only for this test. It is not installed anywhere. Before step 4, run scripts/make_ssh_key_prompt.sh from the repo root. It makes a fresh key and adds it to this file. The key is never committed to GitHub.
   - prompts/step08.txt (about 2 KB, 1-10 KB band): the question plus a made-up routing module (TypeScript).
-- The conversation context is about 20K tokens by the last turns.
+- The conversation context is about 20K tokens by the final turns.
 - Health check first: type hello in Claude Code and confirm a scan for the app appears in Strata Cloud Manager within one minute. If it does not, stop and fix the hook connection.
 
 ## Steps

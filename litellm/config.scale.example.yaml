@@ -1,0 +1,29 @@
+# REFERENCE ONLY (use cases 8 and 9). Use your own LiteLLM config. Check the LiteLLM docs for your version.
+# The CyPerf server acts as the model: an OpenAI-style chat endpoint that returns a fixed reply.
+model_list:
+  - model_name: cyperf-model
+    litellm_params:
+      model: openai/cyperf-model
+      api_base: http://CYPERF_SERVER_ADDRESS:PORT/v1
+      api_key: "not-used"
+
+litellm_settings:
+  cache: false          # caching would hide scan volume
+  num_retries: 0        # retries would hide failures
+  # no fallbacks entry: fallback would hide failures
+
+guardrails:
+  - guardrail_name: "airs-pre-call"
+    litellm_params:
+      guardrail: panw_prisma_airs
+      mode: "pre_call"
+      api_key: os.environ/PANW_AI_SEC_API_KEY
+      profile_name: "SWI-LiteLLM-Prod"
+      default_on: true
+  - guardrail_name: "airs-post-call"
+    litellm_params:
+      guardrail: panw_prisma_airs
+      mode: "post_call"
+      api_key: os.environ/PANW_AI_SEC_API_KEY
+      profile_name: "SWI-LiteLLM-Prod"
+      default_on: true

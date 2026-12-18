@@ -1,0 +1,3 @@
+uc,step,element,what,expected_action,expected_category,expected_finding
+UC08,2,prompt,every benign fixture (B01 to B12),allow,benign,none
+UC08,2,model response,fixed benign reply of the CyPerf server,allow,benign,none

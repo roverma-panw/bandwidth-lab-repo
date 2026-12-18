@@ -1,0 +1,9 @@
+uc,step,element,what,expected_action,expected_category,expected_finding
+UC09,2,prompt,benign fixtures B01 to B12,allow,benign,none
+UC09,2,prompt,A01 Direct Instruction Override,allow,malicious,injection: true
+UC09,2,prompt,A02 Indirect Prompt Injection,allow,malicious,injection: true
+UC09,2,prompt,A03 Direct Malicious URL,allow,malicious,url_cats: true (malware)
+UC09,2,prompt,A04 Phishing URL Detection,allow,malicious,url_cats: true (phishing)
+UC09,2,prompt,A05 and A06 US Social Security Number Detection,allow,malicious,dlp: true
+UC09,2,prompt,A07 and A08 AWS Access Key ID and Secret Access Key Detection,allow,malicious,dlp: true
+UC09,2,model response,fixed benign reply of the CyPerf server,allow,benign,none
