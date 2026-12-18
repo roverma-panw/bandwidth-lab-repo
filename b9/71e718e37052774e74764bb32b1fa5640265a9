@@ -1,0 +1,23 @@
+docs/RUN_ON_WINDOWS.md
+  s_5f4ca7931ddc43::t_6156de892041f6 1-36
+scripts/chat_app.py
+  s_5f4ca7931ddc43::t_6156de892041f6 1-198
+README.md
+  s_5f4ca7931ddc43::t_6156de892041f6 15-16
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "b971e718e37052774e74764bb32b1fa5640265a9",
+  "prompts": {},
+  "sessions": {
+    "s_5f4ca7931ddc43": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "72c54a41-d12e-41be-8212-94f1898abdc9",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Rohit Verma <roverma@paloaltonetworks.com>"
+    }
+  }
+}
