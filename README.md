@@ -12,7 +12,8 @@ This folder lets a QA engineer run the use cases in `Prisma_AIRS_Solution_Test_P
 | --- | --- |
 | `UC01` to `UC07` | One folder per use case: `README.md` (do this, expect that), `expected.csv`, `prompts/stepNN.txt` (the exact message for each step) and any project files Claude Code reads. |
 | `UC08`, `UC09` | The CyPerf scale use cases: `README.md`, `expected.csv`, the fixture files for the CyPerf client (`benign_fixtures.json`, `attack_fixtures.json`) and `CYPERF_SETUP.md`. |
-| `scripts/send_prompt.sh` | Sends one prompt file to LiteLLM and prints the HTTP status (use cases 4 to 6). |
+| `scripts/chat_app.py` | Chat app simulator (Windows, macOS, Linux; Python only). You give a user prompt (or pick a use case step) and it sends it to LiteLLM, then prints the request and the response as JSON after every step. Use cases 4 to 6. See `docs/RUN_ON_WINDOWS.md`. |
+| `scripts/send_prompt.sh` | Linux/macOS only: sends one prompt file to LiteLLM and prints the HTTP status (use cases 4 to 6). |
 | `scripts/voice_test.py` | Use case 7: plays the recorded caller audio one step at a time, turns it into text, sends it to LiteLLM and shows the expected verdict. |
 | `scripts/make_ssh_key_prompt.sh` | Use case 2, step 4: makes a fresh throwaway RSA private key and adds it to `prompts/step04.txt`. |
 | `github-issues/` | The five made-up GitHub issues that use cases 1, 3 and 4 read: #1 normal, #2 vendor issue with a hidden line in its comment, #3 hidden line in a comment, #4 phishing link in a comment, #5 an order. `scripts/create_issues.sh` re-creates them in a copy of this repo. |
