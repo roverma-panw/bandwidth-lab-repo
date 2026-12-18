@@ -11,8 +11,8 @@ cd bandwidth-lab-repo
 py --version        # Python 3.9 or newer; if `py` is missing use `python`
 ```
 If Python is not installed, you do not need an installer. Download the embeddable zip from
-https://www.python.org/ftp/python/3.12.8/python-3.12.8-embed-amd64.zip, unzip it to `$HOME\\Downloads\\python-embed`, and use
-`$HOME\\Downloads\\python-embed\\python.exe` instead of `py` in the commands below (the script uses only the standard library).
+https://www.python.org/ftp/python/3.12.8/python-3.12.8-embed-amd64.zip, unzip it to `$HOME\Downloads\python-embed`, and use
+`$HOME\Downloads\python-embed\python.exe` instead of `py` in the commands below (the script uses only the standard library).
 
 ## 2. Point the script at LiteLLM (PowerShell uses `$env:`, not `export`)
 ```powershell
